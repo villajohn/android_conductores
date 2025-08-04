@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">CUP - Conductores</string>
+    <string name="code">Código</string>
+    <string name="password">Contraseña</string>
+    <string name="login">Ingresar</string>
+    <string name="forgot">¿Olvidaste tu contraseña?</string>
+    <string name="version">1.0.7</string>
+    <string name="empty_error">El campo no puede estar vacío</string>
+    <string name="start_tracking">Iniciar recorrido</string>
+    <string name="stop_tracking">Detener recorrido</string>
+    <string name="state">Estado: </string>
+    <string name="permission_error">No es posible iniciar el recorrido sin el respectivo permiso</string>
+    <string name="dismiss">Entendido</string>
+    <string name="active">Activo</string>
+    <string name="inactive">Inactivo</string>
+    <string name="network_error">No existe una conexión a internet</string>
+    <string name="hour">Última trama enviada a las:</string>
+    <string name="notif_msg">Tracking iniciado</string>
+    <string name="inOrderToShareLocation">Para permitir que los padres y representantes de los estudiantes puedan rastrear la ubicación de la ruta, es necesario activar la localización de segundo plano.</string>
+    <string name="setUp">Configurar</string>
+    <string name="noThanks">No, gracias</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="confirmWantSignOut">¿Desea salir cerrar su sesión y salir de la aplicación?</string>
+    <string name="logout">Salir</string>
+    <string name="requestLocationPermission">Solicitar Permiso Ubicación</string>
+</resources>
